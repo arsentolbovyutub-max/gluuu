@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        .video{
+            padding: 50px 10%;
+            display: flex;
+            justify-content: center;
+        }
+        .video__container{
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        .video__frame{
+            flex: 1;
+            aspect-ratio: 16/9;
+            background: black;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .video__frame iframe{
+            width: 100%;
+            height: 100%;
+        }
+
+        .video__content{
+            flex: 1;
+        }
+
+        .video__ittle{
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: black;
+        }
+
+        .video__description{
+            color: gray;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .video__btn{
+            display: inline-block;
+            padding: 10px 25px;
+            background: royalblue;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .video__btn:hover{
+            background: blue;
+        }
+    </style>
+</head>
+<body>
+    <section class="video">
+        <div class="video__container">
+            <div class="video__frame">
+                <iframe src="https://www.youtube.com/embed/tbnzAVRZ9Xc" frameborder="0" allowfullscreen></iframe>
+            </div>
+
+            <div class="video__content">
+                <h2 class="video__tirle">See it in Action</h2>
+                <p class="video__description">Watch our video to see all the amazing features and benefits that our app
+                    has to offer.</p>
+                    <a href="#" class="video__btn">Get Started</a>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
